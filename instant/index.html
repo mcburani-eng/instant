@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arena Duel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Browser FPS Prototype</p>
+        <h1>Arena Duel</h1>
+        <p class="intro">
+          Step into a compact 3D arena and outplay a computer opponent. Move with
+          the arrow keys and fire with the space bar.
+        </p>
+      </section>
+
+      <section class="game-card" aria-label="Arena Duel game">
+        <canvas id="game" width="960" height="540" aria-label="3D arena game"></canvas>
+
+        <div class="hud" aria-live="polite">
+          <div>
+            <span>Health</span>
+            <strong id="health">100</strong>
+          </div>
+          <div>
+            <span>Enemy</span>
+            <strong id="enemyHealth">100</strong>
+          </div>
+          <div>
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+        </div>
+
+        <div class="overlay" id="overlay">
+          <h2>Arena Ready</h2>
+          <p>Click start, then use arrow keys to move and turn. Press space to shoot.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </section>
+
+      <section class="controls">
+        <article>
+          <strong>Move</strong>
+          <span>Up / Down arrows</span>
+        </article>
+        <article>
+          <strong>Turn</strong>
+          <span>Left / Right arrows</span>
+        </article>
+        <article>
+          <strong>Shoot</strong>
+          <span>Space bar</span>
+        </article>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
